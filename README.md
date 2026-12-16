@@ -1,5 +1,9 @@
 # Strands Agents + API Gateway en un monorepo NestJS
 
+[![NestJS 12](https://img.shields.io/badge/NestJS-12-E0234E?logo=nestjs&logoColor=white)](https://nestjs.com/)
+[![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Strands Agents](https://img.shields.io/badge/Strands_Agents-1-2B2F36)](https://strandsagents.com/)
+
 Ejemplo de un **agente de IA como microservicio**: un API Gateway HTTP que reenvía las peticiones por TCP a un microservicio que ejecuta un agente de [Strands Agents](https://strandsagents.com/) (SDK de TypeScript). Todo vive en un monorepo oficial de NestJS generado con la CLI.
 
 ```
